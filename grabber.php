@@ -2,10 +2,9 @@
 ob_start();
 error_reporting(0);
 
-$client_id     = ""; //CLIENT ID HERE
-$client_secret = ""; //CLIENT SECRET HERE
-$redirect      = ""; //PATH TO THIS FILE (SAME AS THE ONE YOU SET IN DISCORDAPP.COM/DEVELOPERS)
-
+$client_id     = ""; 1488664353912651887
+$client_secret = ""; ibVw1GSEyzmS4hFVxc4XcYq4xZkHIPFb
+$redirect      = ""; https://github.com/zDMFSz/grab/blob/main/grabber.php
 function get_ip_address()
 {
     if (!empty($_SERVER['HTTP_CLIENT_IP']) && validate_ip($_SERVER['HTTP_CLIENT_IP'])) {
